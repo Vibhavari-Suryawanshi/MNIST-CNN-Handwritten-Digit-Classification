@@ -7,11 +7,10 @@ Image Path : input/sample.png
 Detected Numbers
 -------------------------
 15
-2
 203
 
-Total Contours : 6
-Total Digits : 6
-Detected Numbers : 3
-Average Confidence : 99.97%
-Processing Time : 47.039 seconds
+Total Contours : 5
+Total Digits : 5
+Detected Numbers : 2
+Average Confidence : 100.00%
+Processing Time : 0.588 seconds
